@@ -1,0 +1,5 @@
+name: Критичний удар
+event: on_hit
+chance: 20
+actions:
+  - {type: damage_multiplier, value: 1.5}

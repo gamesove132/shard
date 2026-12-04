@@ -1,0 +1,8 @@
+name: Фенікс
+event: on_take_damage
+lethal-only: true
+cooldown: 300
+actions:
+  - {type: revive, health: 8}
+  - {type: particle, particle: FLAME, amount: 60, target: self}
+  - {type: sound, sound: ITEM_TOTEM_USE}

@@ -1,0 +1,8 @@
+type: SWORD
+name: '&4Меч вампіра'
+material: IRON_SWORD
+rarity: EPIC
+model-data: 1004
+texture: vampire_sword
+attributes: {attack_damage: 2}
+abilities: [vampire]

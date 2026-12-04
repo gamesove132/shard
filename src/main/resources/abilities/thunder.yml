@@ -1,0 +1,6 @@
+name: Грім
+event: on_hit
+chance: 15
+cooldown: 5
+actions:
+  - {type: lightning, amount: 4}

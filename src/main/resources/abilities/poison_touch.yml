@@ -1,0 +1,6 @@
+name: Отруйний дотик
+event: on_hit
+chance: 25
+cooldown: 4
+actions:
+  - {type: potion_effect, effect: poison, amplifier: 1, duration: 4, target: enemy}

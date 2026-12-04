@@ -1,0 +1,5 @@
+name: Берсерк
+event: on_hit
+below-health: 8
+actions:
+  - {type: damage_multiplier, value: 1.3}

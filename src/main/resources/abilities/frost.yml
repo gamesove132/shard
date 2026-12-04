@@ -1,0 +1,7 @@
+name: Мороз
+event: on_hit
+chance: 30
+cooldown: 3
+actions:
+  - {type: potion_effect, effect: slowness, amplifier: 2, duration: 3, target: enemy}
+  - {type: particle, particle: SNOWFLAKE, amount: 25}

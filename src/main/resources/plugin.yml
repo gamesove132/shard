@@ -1,0 +1,23 @@
+name: Shard
+version: 1.0.0
+main: ua.shard.ShardPlugin
+api-version: '1.21'
+commands:
+  shard:
+    description: Кастомні предмети та шарди
+permissions:
+  shard.admin:
+    description: Повний доступ
+    default: op
+    children:
+      shard.give: true
+      shard.edit: true
+      shard.reload: true
+      shard.pack: true
+  shard.use:
+    description: Дія здібностей предметів
+    default: true
+  shard.give: {default: op}
+  shard.edit: {default: op}
+  shard.reload: {default: op}
+  shard.pack: {default: op}

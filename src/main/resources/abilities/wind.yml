@@ -1,0 +1,6 @@
+name: Вітер
+event: on_hit
+chance: 20
+cooldown: 6
+actions:
+  - {type: knockback, power: 1.2}

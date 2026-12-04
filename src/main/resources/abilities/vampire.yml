@@ -1,0 +1,6 @@
+name: Вампіризм
+event: on_hit
+chance: 100
+cooldown: 0
+actions:
+  - {type: lifesteal, percent: 15}

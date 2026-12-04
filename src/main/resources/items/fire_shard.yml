@@ -1,0 +1,14 @@
+type: SHARD
+name: '&cВогняний шард'
+lore: ['&7Тримай у другій руці']
+material: AMETHYST_SHARD
+rarity: RARE
+model-data: 1001
+texture: fire_shard
+effects: {strength: 1, fire_resistance: 1}
+events:
+  on_hit:
+    - {type: damage, amount: 2}
+    - {type: ignite, ticks: 40}
+    - {type: particle, particle: FLAME, amount: 20}
+    - {type: sound, sound: ENTITY_BLAZE_HURT}

@@ -1,0 +1,6 @@
+type: HELMET
+name: '&6Шолом фенікса'
+material: GOLDEN_HELMET
+rarity: LEGENDARY
+attributes: {armor: 2, max_health: 4}
+abilities: [phoenix]

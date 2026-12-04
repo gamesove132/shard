@@ -1,0 +1,8 @@
+type: SHARD
+name: '&eГрозовий шард'
+material: GOLD_NUGGET
+rarity: EPIC
+model-data: 1003
+texture: thunder_shard
+effects: {speed: 1}
+abilities: [thunder]

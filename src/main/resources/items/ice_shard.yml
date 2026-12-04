@@ -1,0 +1,8 @@
+type: SHARD
+name: '&bКрижаний шард'
+material: PRISMARINE_SHARD
+rarity: RARE
+model-data: 1002
+texture: ice_shard
+effects: {resistance: 1}
+abilities: [frost]
